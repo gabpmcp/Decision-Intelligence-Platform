@@ -1,0 +1,11 @@
+{
+  "name": "decision-intelligence-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Slice 1 — Protect Baggage Connection (deterministic, no LLM/RAG)",
+  "scripts": {
+    "demo": "node apps/decision-worker/protectBaggageConnection.js",
+    "test": "node --test"
+  }
+}
